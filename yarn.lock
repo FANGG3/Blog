@@ -2601,22 +2601,22 @@
   dependencies:
     execa "5.1.1"
 
-"@vercel/functions@^3.12.2":
-  version "3.12.2"
-  resolved "https://registry.yarnpkg.com/@vercel/functions/-/functions-3.12.2.tgz#13bdb4cb473a69a316fea5f33409e5c1be17240b"
-  integrity sha512-EW6Q6aHVwrZt5bdxAuuGObNnOzU6x+4bJ1rMcTnXVZgbnkqYpKOjXCA4AR2yyz3T0t0HBCVf0nCUnBdRX2kuWw==
+"@vercel/functions@^3.13.0":
+  version "3.13.0"
+  resolved "https://registry.yarnpkg.com/@vercel/functions/-/functions-3.13.0.tgz#f42640867e389f70c5a34312a0b388300a56ab7d"
+  integrity sha512-Hp0vWFhFGyOPQxtbXFeFIaE1YfY3VBgUD8M5rANGlNF6+E1JuED3nzir56mSWccyTbI8xXOSkp78WTHd3Ds3gg==
   dependencies:
-    "@vercel/oidc" "5.0.2"
+    "@vercel/oidc" "5.1.0"
 
 "@vercel/oidc@3.2.0":
   version "3.2.0"
   resolved "https://registry.npmmirror.com/@vercel/oidc/-/oidc-3.2.0.tgz#5782a4d4904443f015808705b5537cf9c3b68528"
   integrity sha512-UycprH3T6n3jH0k44NHMa7pnFHGu/N05MjojYr+Mc6I7obkoLIJujSWwin1pCvdy/eOxrI/l3uDLQsmcrOb4ug==
 
-"@vercel/oidc@5.0.2":
-  version "5.0.2"
-  resolved "https://registry.yarnpkg.com/@vercel/oidc/-/oidc-5.0.2.tgz#4ea4db53001fbb5f9061eaa7bff9c07dfa456acb"
-  integrity sha512-ZCwJ923DzaGq+j5B0LB1cTacQ+kCp9q6QbHkEeRvaDmrYKSBHouzHTEzwjEajpfB/+hw9qKSAD4cQUBTBzSbaw==
+"@vercel/oidc@5.1.0":
+  version "5.1.0"
+  resolved "https://registry.yarnpkg.com/@vercel/oidc/-/oidc-5.1.0.tgz#2398ba72bf57118b06d8a3fa0ae068c1ca5ff7d4"
+  integrity sha512-u7jSyOM33gBbBtkEqJ5zt3Nwgzb9g1tupcHiWCYO4D9UugJKS/H6y2xnZoeWJAS5kWMXy6cwOJlfi0bvTgwLtA==
   dependencies:
     "@vercel/cli-config" "0.5.0"
     "@vercel/cli-exec" "1.1.0"
